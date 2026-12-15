@@ -1,7 +1,7 @@
 {
     "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.23/MicrosoftTeams.schema.json",
     "manifestVersion": "1.23",
-    "version": "1.0.7",
+    "version": "1.1.0",
     "localizationInfo": {
         "defaultLanguageTag": "en",
         "additionalLanguages": [
@@ -13,7 +13,7 @@
     },
     "id": "MicrosoftAppID",
     "developer": {
-        "name": "Gedys Intraware GmbH",
+        "name": "Proalpha GmbH",
         "websiteUrl": "https://www.gedys.com",
         "privacyUrl": "https://gedys.com/de/datenschutz",
         "termsOfUseUrl": "https://gedys.com/de/impressum"
@@ -24,7 +24,7 @@
     },
     "name": {
         "short": "Gedys CXM",
-        "full": "Gedys Intraware GmbH"
+        "full": "Proalpha GmbH"
     },
     "description": {
         "short": "Search records and get notifications from CXM",
